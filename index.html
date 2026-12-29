@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CraveMap · Food, places & vibes</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<header>
+<a class="logo" href="./"><svg width="28" height="35" viewBox="0 0 30 38" aria-hidden="true"><path fill="#d8b43f" d="M15 37Q1 22 1 15a14 14 0 1 1 28 0Q29 22 15 37"/><circle cx="15" cy="15" r="6"/></svg>CraveMap</a>
+<button id="where">Choose location ⌄</button>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">FOOD &nbsp; ✦ &nbsp; PLACES &nbsp; ✦ &nbsp; VIBES</div>
+<h1>WHAT ARE YOU<br>CRAVING <em>today?</em></h1>
+<form id="search">
+<div class="bar"><input id="query" required maxlength="100" aria-label="Search for a dish" placeholder="Try “veg momos under ₹250”"><button aria-label="Search">→</button></div>
+<div class="filters">
+<select id="diet" aria-label="Diet"><option value="">Any diet</option><option value="true">Veg</option><option value="false">Non-veg</option></select>
+<select id="budget" aria-label="Per dish budget"><option value="">Budget</option><option value="199">Under ₹199</option><option value="299">Under ₹299</option><option value="499">Under ₹499</option><option value="799">Under ₹799</option></select>
+<select id="radius" aria-label="Distance from current location"><option value="3000">3 km</option><option value="5000">5 km</option><option value="10000">10 km</option></select>
+<button type="reset">Reset</button>
+</div>
+</form>
+</section>
+<section id="results" hidden tabindex="-1"><h2 id="heading"></h2><p id="status" role="status"></p><div id="list"></div></section>
+<section class="picks"><h2>Follow your craving</h2>
+<div class="grid">
+<button data-dish="Biryani" style="background-image:url(2.jpg)">Biryani</button>
+<button data-dish="Samosa" style="background-image:url(4.jpg)">Samosa</button>
+<button data-dish="Pizza" style="background-image:url(6.jpg)">Pizza</button>
+<button data-dish="Salad" style="background-image:url(7.jpg)">Salad</button>
+</div></section>
+</main>
+<footer>Menus from <a href="https://indiarestros.com/">IndiaRestros</a> · Photos for inspiration from Unsplash</footer>
+<dialog id="locationBox">
+<button id="closeBox" aria-label="Close">×</button>
+<h2>Where are you eating?</h2>
+<p>Nearby search shares rounded coordinates with IndiaRestros. Your exact position stays in this tab.</p>
+<button class="gold" id="locate">Use my location</button>
+<p role="status" id="message"></p>
+<form id="manual">
+<label>City<input id="city" required placeholder="Enter city"></label>
+<label>Locality (optional)<input id="area" placeholder="Enter neighbourhood"></label>
+<button class="gold">Use this area</button>
+</form></dialog>
+<script src="app.js"></script>
+</html>
