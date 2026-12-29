@@ -1,4 +1,4 @@
-:HL["/_next/static/css/0941f60aa0e0b626.css","style"]
+:HL["/_next/static/css/b1fca50e730db4c0.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"s0ajvVoWAvuuHheSZdR0I","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qITPb-64lXt_SmPp4JAk4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
